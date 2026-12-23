@@ -1,0 +1,70 @@
+{
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "end": 38.68,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "N1",
+   "text": "What if you fell into a *black hole*?",
+   "gap": 0.5,
+   "at": 0.3,
+   "dur": 1.9
+  },
+  {
+   "id": "N2",
+   "text": "Well, it depends on the size.",
+   "gap": 0.5,
+   "at": 2.7,
+   "dur": 1.66
+  },
+  {
+   "id": "N3",
+   "text": "A small one would stretch you like *spaghetti*. Scientists literally call it spaghettification.",
+   "gap": 0.5,
+   "at": 4.86,
+   "dur": 5.34
+  },
+  {
+   "id": "N4",
+   "text": "But a *giant* black hole? You could cross the edge and feel totally fine.",
+   "gap": 0.5,
+   "at": 10.7,
+   "dur": 4.62
+  },
+  {
+   "id": "N5",
+   "text": "Now here's the weird part.",
+   "gap": 0.5,
+   "at": 15.82,
+   "dur": 1.9
+  },
+  {
+   "id": "N6",
+   "text": "To your friend watching from far away, you would *never* fall in.",
+   "gap": 0.5,
+   "at": 18.22,
+   "dur": 3.9
+  },
+  {
+   "id": "N7",
+   "text": "You'd slow down... turn red... and *freeze* at the edge, fading away forever.",
+   "gap": 0.5,
+   "at": 22.62,
+   "dur": 6.54
+  },
+  {
+   "id": "N8",
+   "text": "But for you? You keep falling. And there's *no way back*.",
+   "gap": 0.5,
+   "at": 29.66,
+   "dur": 4.38
+  },
+  {
+   "id": "N9",
+   "text": "Follow for more what ifs.",
+   "gap": 0.5,
+   "at": 34.54,
+   "dur": 1.74
+  }
+ ]
+}

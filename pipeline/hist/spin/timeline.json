@@ -1,0 +1,204 @@
+{
+ "lines": [
+  {
+   "id": "N1",
+   "at": 0.3,
+   "dur": 2.72,
+   "end": 3.02,
+   "chunks": [
+    {
+     "text": "What if the Earth",
+     "t0": 0.3,
+     "t1": 1.091
+    },
+    {
+     "text": "suddenly *stopped* *spinning?*",
+     "t0": 1.091,
+     "t1": 3.02
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "at": 3.74,
+   "dur": 5.84,
+   "end": 9.58,
+   "chunks": [
+    {
+     "text": "Right now,",
+     "t0": 3.74,
+     "t1": 4.353
+    },
+    {
+     "text": "at the equator,",
+     "t0": 4.353,
+     "t1": 5.2
+    },
+    {
+     "text": "you're moving about *one*",
+     "t0": 5.2,
+     "t1": 6.353
+    },
+    {
+     "text": "*thousand* *miles* *an* *hour.*",
+     "t0": 6.353,
+     "t1": 7.88
+    },
+    {
+     "text": "You just can't feel it.",
+     "t0": 7.88,
+     "t1": 9.58
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "at": 10.3,
+   "dur": 6.48,
+   "end": 16.78,
+   "chunks": [
+    {
+     "text": "If the Earth stopped,",
+     "t0": 10.3,
+     "t1": 11.700000000000001
+    },
+    {
+     "text": "you wouldn't. You,",
+     "t0": 11.700000000000001,
+     "t1": 12.780000000000001
+    },
+    {
+     "text": "the air,",
+     "t0": 12.780000000000001,
+     "t1": 13.620000000000001
+    },
+    {
+     "text": "the oceans...",
+     "t0": 13.620000000000001,
+     "t1": 14.758000000000001
+    },
+    {
+     "text": "*everything* keeps going.",
+     "t0": 14.758000000000001,
+     "t1": 16.78
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "at": 17.5,
+   "dur": 3.04,
+   "end": 20.54,
+   "chunks": [
+    {
+     "text": "Winds faster than any",
+     "t0": 17.5,
+     "t1": 18.93
+    },
+    {
+     "text": "*tornado* would sweep the planet.",
+     "t0": 18.93,
+     "t1": 20.54
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "at": 21.26,
+   "dur": 5.92,
+   "end": 27.18,
+   "chunks": [
+    {
+     "text": "Over time,",
+     "t0": 21.26,
+     "t1": 21.92
+    },
+    {
+     "text": "the oceans would drain",
+     "t0": 21.92,
+     "t1": 22.974
+    },
+    {
+     "text": "toward the *poles,*",
+     "t0": 22.974,
+     "t1": 24.16
+    },
+    {
+     "text": "and a giant band",
+     "t0": 24.16,
+     "t1": 25.233
+    },
+    {
+     "text": "of land would rise",
+     "t0": 25.233,
+     "t1": 26.494
+    },
+    {
+     "text": "around the middle.",
+     "t0": 26.494,
+     "t1": 27.18
+    }
+   ]
+  },
+  {
+   "id": "N6",
+   "at": 27.9,
+   "dur": 6.8,
+   "end": 34.699999999999996,
+   "chunks": [
+    {
+     "text": "And a single day?",
+     "t0": 27.9,
+     "t1": 29.046999999999997
+    },
+    {
+     "text": "It would last a",
+     "t0": 29.046999999999997,
+     "t1": 29.793
+    },
+    {
+     "text": "*whole* *year.*",
+     "t0": 29.793,
+     "t1": 30.84
+    },
+    {
+     "text": "Six months of sunlight.",
+     "t0": 30.84,
+     "t1": 33.04
+    },
+    {
+     "text": "Six months of night.",
+     "t0": 33.04,
+     "t1": 34.699999999999996
+    }
+   ]
+  },
+  {
+   "id": "N7",
+   "at": 35.42,
+   "dur": 2.16,
+   "end": 37.58,
+   "chunks": [
+    {
+     "text": "Good news: it's basically *impossible.*",
+     "t0": 35.42,
+     "t1": 37.58
+    }
+   ]
+  },
+  {
+   "id": "N8",
+   "at": 38.3,
+   "dur": 1.6,
+   "end": 39.9,
+   "chunks": [
+    {
+     "text": "Follow for more what ifs.",
+     "t0": 38.3,
+     "t1": 39.9
+    }
+   ]
+  }
+ ],
+ "end": 42.52
+}

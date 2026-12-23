@@ -1,0 +1,195 @@
+{
+ "lines": [
+  {
+   "id": "N1",
+   "at": 0.3,
+   "dur": 1.92,
+   "end": 2.2199999999999998,
+   "chunks": [
+    {
+     "text": "Nobody really knows who",
+     "t0": 0.3,
+     "t1": 1.34
+    },
+    {
+     "text": "*Jane* is.",
+     "t0": 1.34,
+     "t1": 2.2199999999999998
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "at": 2.7,
+   "dur": 3.04,
+   "end": 5.74,
+   "chunks": [
+    {
+     "text": "But this song tells",
+     "t0": 2.7,
+     "t1": 3.7800000000000002
+    },
+    {
+     "text": "you *exactly* what happened",
+     "t0": 3.7800000000000002,
+     "t1": 5.207000000000001
+    },
+    {
+     "text": "to her.",
+     "t0": 5.207000000000001,
+     "t1": 5.74
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "at": 6.6,
+   "dur": 1.36,
+   "end": 7.96,
+   "chunks": [
+    {
+     "text": "Imagine you grew up",
+     "t0": 6.6,
+     "t1": 7.512
+    },
+    {
+     "text": "with *her.*",
+     "t0": 7.512,
+     "t1": 7.96
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "at": 9.0,
+   "dur": 1.68,
+   "end": 10.68,
+   "chunks": [
+    {
+     "text": "She was always going",
+     "t0": 9.0,
+     "t1": 9.987
+    },
+    {
+     "text": "to be a *star.*",
+     "t0": 9.987,
+     "t1": 10.68
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "at": 13.0,
+   "dur": 2.16,
+   "end": 15.16,
+   "chunks": [
+    {
+     "text": "Then the whole *world*",
+     "t0": 13.0,
+     "t1": 14.16
+    },
+    {
+     "text": "learned her name.",
+     "t0": 14.16,
+     "t1": 15.16
+    }
+   ]
+  },
+  {
+   "id": "N6",
+   "at": 26.0,
+   "dur": 2.56,
+   "end": 28.56,
+   "chunks": [
+    {
+     "text": "Everyone *loved* her...",
+     "t0": 26.0,
+     "t1": 27.653
+    },
+    {
+     "text": "or said they did.",
+     "t0": 27.653,
+     "t1": 28.56
+    }
+   ]
+  },
+  {
+   "id": "N7",
+   "at": 37.5,
+   "dur": 2.24,
+   "end": 39.74,
+   "chunks": [
+    {
+     "text": "But nobody ever asked",
+     "t0": 37.5,
+     "t1": 38.647
+    },
+    {
+     "text": "if she was *okay.*",
+     "t0": 38.647,
+     "t1": 39.74
+    }
+   ]
+  },
+  {
+   "id": "N8",
+   "at": 69.4,
+   "dur": 2.8,
+   "end": 72.2,
+   "chunks": [
+    {
+     "text": "They adored her...",
+     "t0": 69.4,
+     "t1": 71.293
+    },
+    {
+     "text": "until they *didn't.*",
+     "t0": 71.293,
+     "t1": 72.2
+    }
+   ]
+  },
+  {
+   "id": "N9",
+   "at": 72.4,
+   "dur": 2.64,
+   "end": 75.04,
+   "chunks": [
+    {
+     "text": "And you were the",
+     "t0": 72.4,
+     "t1": 72.992
+    },
+    {
+     "text": "only one who never",
+     "t0": 72.992,
+     "t1": 73.726
+    },
+    {
+     "text": "wanted *anything* from her.",
+     "t0": 73.726,
+     "t1": 75.04
+    }
+   ]
+  },
+  {
+   "id": "N10",
+   "at": 75.3,
+   "dur": 1.6,
+   "end": 76.89999999999999,
+   "chunks": [
+    {
+     "text": "Which song should I",
+     "t0": 75.3,
+     "t1": 76.15299999999999
+    },
+    {
+     "text": "do *next?*",
+     "t0": 76.15299999999999,
+     "t1": 76.89999999999999
+    }
+   ]
+  }
+ ],
+ "end": 78.0
+}

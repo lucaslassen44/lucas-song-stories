@@ -1,0 +1,110 @@
+{
+ "lines": [
+  {
+   "id": "N1",
+   "at": 0.3,
+   "dur": 3.68,
+   "end": 3.98,
+   "chunks": [
+    {
+     "text": "She wrote this about",
+     "t0": 0.3,
+     "t1": 1.2
+    },
+    {
+     "text": "the voice in her",
+     "t0": 1.2,
+     "t1": 1.964
+    },
+    {
+     "text": "head that says she's",
+     "t0": 1.964,
+     "t1": 3.0
+    },
+    {
+     "text": "not *pretty* *enough.*",
+     "t0": 3.0,
+     "t1": 3.98
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "at": 4.9,
+   "dur": 2.08,
+   "end": 6.98,
+   "chunks": [
+    {
+     "text": "Now imagine it's your",
+     "t0": 4.9,
+     "t1": 6.0040000000000004
+    },
+    {
+     "text": "*best* *friend.*",
+     "t0": 6.0040000000000004,
+     "t1": 6.98
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "at": 63.4,
+   "dur": 2.56,
+   "end": 65.96,
+   "chunks": [
+    {
+     "text": "And you have no",
+     "t0": 63.4,
+     "t1": 64.376
+    },
+    {
+     "text": "idea how bad it's *gotten.*",
+     "t0": 64.376,
+     "t1": 65.96
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "at": 100.4,
+   "dur": 3.36,
+   "end": 103.76,
+   "chunks": [
+    {
+     "text": "Check on your friends.",
+     "t0": 100.4,
+     "t1": 101.808
+    },
+    {
+     "text": "Even the ones who",
+     "t0": 101.808,
+     "t1": 102.816
+    },
+    {
+     "text": "*seem* *okay.*",
+     "t0": 102.816,
+     "t1": 103.76
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "at": 108.3,
+   "dur": 1.44,
+   "end": 109.74,
+   "chunks": [
+    {
+     "text": "Which song should I",
+     "t0": 108.3,
+     "t1": 108.993
+    },
+    {
+     "text": "do *next?*",
+     "t0": 108.993,
+     "t1": 109.74
+    }
+   ]
+  }
+ ],
+ "end": 111.0
+}

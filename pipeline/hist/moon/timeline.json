@@ -1,0 +1,232 @@
+{
+ "lines": [
+  {
+   "id": "N1",
+   "at": 0.3,
+   "dur": 3.12,
+   "end": 3.42,
+   "chunks": [
+    {
+     "text": "What if the Moon just...",
+     "t0": 0.3,
+     "t1": 2.673
+    },
+    {
+     "text": "*disappeared?*",
+     "t0": 2.673,
+     "t1": 3.42
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "at": 4.14,
+   "dur": 4.32,
+   "end": 8.46,
+   "chunks": [
+    {
+     "text": "First,",
+     "t0": 4.14,
+     "t1": 4.72
+    },
+    {
+     "text": "the nights would get",
+     "t0": 4.72,
+     "t1": 5.42
+    },
+    {
+     "text": "*really* dark.",
+     "t0": 5.42,
+     "t1": 6.647
+    },
+    {
+     "text": "No moonlight. Ever.",
+     "t0": 6.647,
+     "t1": 8.46
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "at": 9.18,
+   "dur": 5.92,
+   "end": 15.1,
+   "chunks": [
+    {
+     "text": "Then the oceans.",
+     "t0": 9.18,
+     "t1": 10.41
+    },
+    {
+     "text": "The Moon causes most",
+     "t0": 10.41,
+     "t1": 11.633
+    },
+    {
+     "text": "of our tides.",
+     "t0": 11.633,
+     "t1": 12.58
+    },
+    {
+     "text": "Without it,",
+     "t0": 12.58,
+     "t1": 13.3
+    },
+    {
+     "text": "tides would shrink to",
+     "t0": 13.3,
+     "t1": 14.26
+    },
+    {
+     "text": "about a *third.*",
+     "t0": 14.26,
+     "t1": 15.1
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "at": 15.82,
+   "dur": 5.44,
+   "end": 21.26,
+   "chunks": [
+    {
+     "text": "Animals that hunt, hide,",
+     "t0": 15.82,
+     "t1": 17.687
+    },
+    {
+     "text": "or breed by moonlight",
+     "t0": 17.687,
+     "t1": 19.233
+    },
+    {
+     "text": "would be completely *lost.*",
+     "t0": 19.233,
+     "t1": 21.26
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "at": 21.98,
+   "dur": 2.24,
+   "end": 24.22,
+   "chunks": [
+    {
+     "text": "But the scariest part",
+     "t0": 21.98,
+     "t1": 23.167
+    },
+    {
+     "text": "takes longer.",
+     "t0": 23.167,
+     "t1": 24.22
+    }
+   ]
+  },
+  {
+   "id": "N6",
+   "at": 24.94,
+   "dur": 5.6,
+   "end": 30.54,
+   "chunks": [
+    {
+     "text": "The Moon keeps Earth's",
+     "t0": 24.94,
+     "t1": 26.380000000000003
+    },
+    {
+     "text": "tilt steady.",
+     "t0": 26.380000000000003,
+     "t1": 27.36
+    },
+    {
+     "text": "Without it,",
+     "t0": 27.36,
+     "t1": 28.42
+    },
+    {
+     "text": "Earth would slowly start",
+     "t0": 28.42,
+     "t1": 29.873
+    },
+    {
+     "text": "to *wobble.*",
+     "t0": 29.873,
+     "t1": 30.54
+    }
+   ]
+  },
+  {
+   "id": "N7",
+   "at": 31.26,
+   "dur": 5.44,
+   "end": 36.7,
+   "chunks": [
+    {
+     "text": "Over millions of years,",
+     "t0": 31.26,
+     "t1": 32.812000000000005
+    },
+    {
+     "text": "that could swing our",
+     "t0": 32.812000000000005,
+     "t1": 33.730000000000004
+    },
+    {
+     "text": "seasons between *ice* *ages*",
+     "t0": 33.730000000000004,
+     "t1": 35.38
+    },
+    {
+     "text": "and scorching heat.",
+     "t0": 35.38,
+     "t1": 36.7
+    }
+   ]
+  },
+  {
+   "id": "N8",
+   "at": 37.42,
+   "dur": 2.56,
+   "end": 39.980000000000004,
+   "chunks": [
+    {
+     "text": "So next time you",
+     "t0": 37.42,
+     "t1": 38.1
+    },
+    {
+     "text": "see the Moon,",
+     "t0": 38.1,
+     "t1": 39.160000000000004
+    },
+    {
+     "text": "say *thanks.*",
+     "t0": 39.160000000000004,
+     "t1": 39.980000000000004
+    }
+   ]
+  },
+  {
+   "id": "N9",
+   "at": 40.7,
+   "dur": 2.8,
+   "end": 43.5,
+   "chunks": [
+    {
+     "text": "What should I do next?",
+     "t0": 40.7,
+     "t1": 41.85
+    },
+    {
+     "text": "Comment a what if.",
+     "t0": 41.85,
+     "t1": 43.5
+    }
+   ]
+  }
+ ],
+ "end": 46.12
+}

@@ -1,0 +1,51 @@
+{
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "end": 92.0,
+ "lines": [
+  {
+   "id": "N1",
+   "at": 0.3,
+   "text": "He wrote this song at *nineteen*, about the one thing guys are never *allowed* to do."
+  },
+  {
+   "id": "N2",
+   "at": 6.1,
+   "text": "*Cry.*"
+  },
+  {
+   "id": "N3",
+   "at": 7.1,
+   "text": "This is *Boys Don't Cry*, by The Cure."
+  },
+  {
+   "id": "N4",
+   "at": 10.4,
+   "text": "Now imagine it's *you*."
+  },
+  {
+   "id": "N5",
+   "at": 12.4,
+   "text": "You said something you can't take *back*, and she walked *out*."
+  },
+  {
+   "id": "N6",
+   "at": 16.6,
+   "text": "And all you want to do is say *sorry*."
+  },
+  {
+   "id": "V2",
+   "at": 52.0,
+   "text": "Guys get taught to *hide* it. So you laugh it off, and break down *alone*."
+  },
+  {
+   "id": "V3",
+   "at": 86.4,
+   "text": "Boys don't cry... but maybe they *should*."
+  },
+  {
+   "id": "V4",
+   "at": 89.8,
+   "text": "Which song should I do *next*?"
+  }
+ ]
+}

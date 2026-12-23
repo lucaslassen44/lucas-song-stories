@@ -1,0 +1,77 @@
+{
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "end": 51.32,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "N1",
+   "text": "In 1932, Australia declared war... on *birds*. And lost.",
+   "gap": 0.5,
+   "at": 0.3,
+   "dur": 5.5
+  },
+  {
+   "id": "N2",
+   "text": "After World War One, soldiers were given farmland in Western Australia.",
+   "gap": 0.5,
+   "at": 6.3,
+   "dur": 4.14
+  },
+  {
+   "id": "N3",
+   "text": "Then about twenty thousand *emus* showed up, and ate everything.",
+   "gap": 0.5,
+   "at": 10.94,
+   "dur": 4.86
+  },
+  {
+   "id": "N4",
+   "text": "So the army sent in soldiers, with *machine guns*.",
+   "gap": 0.5,
+   "at": 16.3,
+   "dur": 3.74
+  },
+  {
+   "id": "N5",
+   "text": "Easy, right? *Wrong*.",
+   "gap": 0.5,
+   "at": 20.54,
+   "dur": 2.3
+  },
+  {
+   "id": "N6",
+   "text": "The emus split into tiny groups and *scattered* the second the shooting started.",
+   "gap": 0.5,
+   "at": 23.34,
+   "dur": 4.14
+  },
+  {
+   "id": "N7",
+   "text": "The soldiers mounted a gun on a truck to chase them. The emus *outran* it.",
+   "gap": 0.5,
+   "at": 27.98,
+   "dur": 4.86
+  },
+  {
+   "id": "N8",
+   "text": "Thousands of bullets later, the army *gave up* and went home.",
+   "gap": 0.5,
+   "at": 33.34,
+   "dur": 4.78
+  },
+  {
+   "id": "N9",
+   "text": "Their commander said, with soldiers as tough as these birds, he could face *any army in the world*.",
+   "gap": 0.5,
+   "at": 38.62,
+   "dur": 5.5
+  },
+  {
+   "id": "N10",
+   "text": "The emus won the war. Follow for more history they didn't teach you.",
+   "gap": 0.5,
+   "at": 44.62,
+   "dur": 4.3
+  }
+ ]
+}

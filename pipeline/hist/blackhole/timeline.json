@@ -1,0 +1,187 @@
+{
+ "lines": [
+  {
+   "id": "N1",
+   "at": 0.3,
+   "dur": 1.68,
+   "end": 1.98,
+   "chunks": [
+    {
+     "text": "What if you fell",
+     "t0": 0.3,
+     "t1": 0.9079999999999999
+    },
+    {
+     "text": "into a *black* *hole?*",
+     "t0": 0.9079999999999999,
+     "t1": 1.98
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "at": 2.7,
+   "dur": 1.44,
+   "end": 4.140000000000001,
+   "chunks": [
+    {
+     "text": "Well,",
+     "t0": 2.7,
+     "t1": 2.833
+    },
+    {
+     "text": "it depends on the size.",
+     "t0": 2.833,
+     "t1": 4.140000000000001
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "at": 4.86,
+   "dur": 5.12,
+   "end": 9.98,
+   "chunks": [
+    {
+     "text": "A small one would",
+     "t0": 4.86,
+     "t1": 5.7
+    },
+    {
+     "text": "stretch you like *spaghetti.*",
+     "t0": 5.7,
+     "t1": 7.1000000000000005
+    },
+    {
+     "text": "Scientists literally call it spaghettification.",
+     "t0": 7.1000000000000005,
+     "t1": 9.98
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "at": 10.7,
+   "dur": 4.4,
+   "end": 15.1,
+   "chunks": [
+    {
+     "text": "But a *giant* black hole?",
+     "t0": 10.7,
+     "t1": 12.36
+    },
+    {
+     "text": "You could cross the",
+     "t0": 12.36,
+     "t1": 13.468
+    },
+    {
+     "text": "edge and feel totally fine.",
+     "t0": 13.468,
+     "t1": 15.1
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "at": 15.82,
+   "dur": 1.68,
+   "end": 17.5,
+   "chunks": [
+    {
+     "text": "Now here's the weird part.",
+     "t0": 15.82,
+     "t1": 17.5
+    }
+   ]
+  },
+  {
+   "id": "N6",
+   "at": 18.22,
+   "dur": 3.68,
+   "end": 21.9,
+   "chunks": [
+    {
+     "text": "To your friend watching",
+     "t0": 18.22,
+     "t1": 19.212
+    },
+    {
+     "text": "from far away,",
+     "t0": 19.212,
+     "t1": 20.56
+    },
+    {
+     "text": "you would *never* fall in.",
+     "t0": 20.56,
+     "t1": 21.9
+    }
+   ]
+  },
+  {
+   "id": "N7",
+   "at": 22.62,
+   "dur": 6.32,
+   "end": 28.94,
+   "chunks": [
+    {
+     "text": "You'd slow down...",
+     "t0": 22.62,
+     "t1": 24.284000000000002
+    },
+    {
+     "text": "turn red...",
+     "t0": 24.284000000000002,
+     "t1": 25.68
+    },
+    {
+     "text": "and *freeze* at the edge,",
+     "t0": 25.68,
+     "t1": 27.557000000000002
+    },
+    {
+     "text": "fading away forever.",
+     "t0": 27.557000000000002,
+     "t1": 28.94
+    }
+   ]
+  },
+  {
+   "id": "N8",
+   "at": 29.66,
+   "dur": 4.16,
+   "end": 33.82,
+   "chunks": [
+    {
+     "text": "But for you?",
+     "t0": 29.66,
+     "t1": 30.5
+    },
+    {
+     "text": "You keep falling.",
+     "t0": 30.5,
+     "t1": 32.45
+    },
+    {
+     "text": "And there's *no* *way* *back.*",
+     "t0": 32.45,
+     "t1": 33.82
+    }
+   ]
+  },
+  {
+   "id": "N9",
+   "at": 34.54,
+   "dur": 1.52,
+   "end": 36.06,
+   "chunks": [
+    {
+     "text": "Follow for more what ifs.",
+     "t0": 34.54,
+     "t1": 36.06
+    }
+   ]
+  }
+ ],
+ "end": 38.68
+}

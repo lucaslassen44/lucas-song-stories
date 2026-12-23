@@ -1,0 +1,194 @@
+{
+ "lines": [
+  {
+   "id": "N1",
+   "at": 0.3,
+   "dur": 1.52,
+   "end": 1.82,
+   "chunks": [
+    {
+     "text": "What if you *never* slept?",
+     "t0": 0.3,
+     "t1": 1.82
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "at": 2.54,
+   "dur": 4.16,
+   "end": 6.7,
+   "chunks": [
+    {
+     "text": "After one night,",
+     "t0": 2.54,
+     "t1": 3.7880000000000003
+    },
+    {
+     "text": "your brain works about",
+     "t0": 3.7880000000000003,
+     "t1": 4.9670000000000005
+    },
+    {
+     "text": "as badly as being *drunk.*",
+     "t0": 4.9670000000000005,
+     "t1": 6.7
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "at": 7.42,
+   "dur": 5.84,
+   "end": 13.26,
+   "chunks": [
+    {
+     "text": "After two days,",
+     "t0": 7.42,
+     "t1": 8.332
+    },
+    {
+     "text": "your brain starts taking *microsleeps.*",
+     "t0": 8.332,
+     "t1": 10.764
+    },
+    {
+     "text": "Tiny blackouts you don't",
+     "t0": 10.764,
+     "t1": 12.428
+    },
+    {
+     "text": "even notice.",
+     "t0": 12.428,
+     "t1": 13.26
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "at": 13.98,
+   "dur": 6.8,
+   "end": 20.78,
+   "chunks": [
+    {
+     "text": "In 1964,",
+     "t0": 13.98,
+     "t1": 15.46
+    },
+    {
+     "text": "a teenager named Randy",
+     "t0": 15.46,
+     "t1": 16.95
+    },
+    {
+     "text": "Gardner stayed awake for",
+     "t0": 16.95,
+     "t1": 18.631
+    },
+    {
+     "text": "*eleven* *days* straight.",
+     "t0": 18.631,
+     "t1": 20.78
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "at": 21.5,
+   "dur": 5.68,
+   "end": 27.18,
+   "chunks": [
+    {
+     "text": "He started forgetting words,",
+     "t0": 21.5,
+     "t1": 23.317
+    },
+    {
+     "text": "seeing things that weren't there,",
+     "t0": 23.317,
+     "t1": 25.22
+    },
+    {
+     "text": "and believing he was",
+     "t0": 25.22,
+     "t1": 26.259999999999998
+    },
+    {
+     "text": "someone *else.*",
+     "t0": 26.259999999999998,
+     "t1": 27.18
+    }
+   ]
+  },
+  {
+   "id": "N6",
+   "at": 27.9,
+   "dur": 4.56,
+   "end": 32.46,
+   "chunks": [
+    {
+     "text": "Sleep is when your",
+     "t0": 27.9,
+     "t1": 28.66
+    },
+    {
+     "text": "brain cleans itself,",
+     "t0": 28.66,
+     "t1": 30.113
+    },
+    {
+     "text": "saves your memories,",
+     "t0": 30.113,
+     "t1": 31.22
+    },
+    {
+     "text": "and *resets.*",
+     "t0": 31.22,
+     "t1": 32.46
+    }
+   ]
+  },
+  {
+   "id": "N7",
+   "at": 33.18,
+   "dur": 4.0,
+   "end": 37.18,
+   "chunks": [
+    {
+     "text": "So,",
+     "t0": 33.18,
+     "t1": 33.633
+    },
+    {
+     "text": "if you're watching this",
+     "t0": 33.633,
+     "t1": 34.673
+    },
+    {
+     "text": "at three A M...",
+     "t0": 34.673,
+     "t1": 36.14
+    },
+    {
+     "text": "go to *bed.*",
+     "t0": 36.14,
+     "t1": 37.18
+    }
+   ]
+  },
+  {
+   "id": "N8",
+   "at": 38.06,
+   "dur": 2.08,
+   "end": 40.14,
+   "chunks": [
+    {
+     "text": "Follow for more what ifs.",
+     "t0": 38.06,
+     "t1": 40.14
+    }
+   ]
+  }
+ ],
+ "end": 42.76
+}

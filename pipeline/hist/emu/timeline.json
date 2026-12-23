@@ -1,0 +1,245 @@
+{
+ "lines": [
+  {
+   "id": "N1",
+   "at": 0.3,
+   "dur": 5.28,
+   "end": 5.58,
+   "chunks": [
+    {
+     "text": "In 1932,",
+     "t0": 0.3,
+     "t1": 1.468
+    },
+    {
+     "text": "Australia declared war...",
+     "t0": 1.468,
+     "t1": 3.42
+    },
+    {
+     "text": "on *birds.*",
+     "t0": 3.42,
+     "t1": 4.34
+    },
+    {
+     "text": "And lost.",
+     "t0": 4.34,
+     "t1": 5.58
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "at": 6.3,
+   "dur": 3.92,
+   "end": 10.219999999999999,
+   "chunks": [
+    {
+     "text": "After World War One,",
+     "t0": 6.3,
+     "t1": 7.544
+    },
+    {
+     "text": "soldiers were given farmland",
+     "t0": 7.544,
+     "t1": 8.993
+    },
+    {
+     "text": "in Western Australia.",
+     "t0": 8.993,
+     "t1": 10.219999999999999
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "at": 10.94,
+   "dur": 4.64,
+   "end": 15.579999999999998,
+   "chunks": [
+    {
+     "text": "Then about twenty thousand",
+     "t0": 10.94,
+     "t1": 12.487
+    },
+    {
+     "text": "*emus* showed up,",
+     "t0": 12.487,
+     "t1": 13.87
+    },
+    {
+     "text": "and ate everything.",
+     "t0": 13.87,
+     "t1": 15.579999999999998
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "at": 16.3,
+   "dur": 3.52,
+   "end": 19.82,
+   "chunks": [
+    {
+     "text": "So the army sent",
+     "t0": 16.3,
+     "t1": 17.153000000000002
+    },
+    {
+     "text": "in soldiers,",
+     "t0": 17.153000000000002,
+     "t1": 18.14
+    },
+    {
+     "text": "with *machine* *guns.*",
+     "t0": 18.14,
+     "t1": 19.82
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "at": 20.54,
+   "dur": 2.08,
+   "end": 22.619999999999997,
+   "chunks": [
+    {
+     "text": "Easy, right? *Wrong.*",
+     "t0": 20.54,
+     "t1": 22.619999999999997
+    }
+   ]
+  },
+  {
+   "id": "N6",
+   "at": 23.34,
+   "dur": 3.92,
+   "end": 27.259999999999998,
+   "chunks": [
+    {
+     "text": "The emus split into",
+     "t0": 23.34,
+     "t1": 24.444
+    },
+    {
+     "text": "tiny groups and *scattered*",
+     "t0": 24.444,
+     "t1": 25.759999999999998
+    },
+    {
+     "text": "the second the shooting started.",
+     "t0": 25.759999999999998,
+     "t1": 27.259999999999998
+    }
+   ]
+  },
+  {
+   "id": "N7",
+   "at": 27.98,
+   "dur": 4.64,
+   "end": 32.62,
+   "chunks": [
+    {
+     "text": "The soldiers mounted a",
+     "t0": 27.98,
+     "t1": 29.1
+    },
+    {
+     "text": "gun on a truck",
+     "t0": 29.1,
+     "t1": 29.953
+    },
+    {
+     "text": "to chase them.",
+     "t0": 29.953,
+     "t1": 31.04
+    },
+    {
+     "text": "The emus *outran* it.",
+     "t0": 31.04,
+     "t1": 32.62
+    }
+   ]
+  },
+  {
+   "id": "N8",
+   "at": 33.34,
+   "dur": 4.56,
+   "end": 37.900000000000006,
+   "chunks": [
+    {
+     "text": "Thousands of bullets later,",
+     "t0": 33.34,
+     "t1": 34.800000000000004
+    },
+    {
+     "text": "the army *gave* *up*",
+     "t0": 34.800000000000004,
+     "t1": 35.88
+    },
+    {
+     "text": "and went home.",
+     "t0": 35.88,
+     "t1": 37.900000000000006
+    }
+   ]
+  },
+  {
+   "id": "N9",
+   "at": 38.62,
+   "dur": 5.28,
+   "end": 43.9,
+   "chunks": [
+    {
+     "text": "Their commander said,",
+     "t0": 38.62,
+     "t1": 39.772
+    },
+    {
+     "text": "with soldiers as tough",
+     "t0": 39.772,
+     "t1": 40.727
+    },
+    {
+     "text": "as these birds,",
+     "t0": 40.727,
+     "t1": 41.766999999999996
+    },
+    {
+     "text": "he could face *any*",
+     "t0": 41.766999999999996,
+     "t1": 42.699999999999996
+    },
+    {
+     "text": "*army* *in* *the* *world.*",
+     "t0": 42.699999999999996,
+     "t1": 43.9
+    }
+   ]
+  },
+  {
+   "id": "N10",
+   "at": 44.62,
+   "dur": 4.08,
+   "end": 48.699999999999996,
+   "chunks": [
+    {
+     "text": "The emus won the war.",
+     "t0": 44.62,
+     "t1": 46.196999999999996
+    },
+    {
+     "text": "Follow for more history",
+     "t0": 46.196999999999996,
+     "t1": 47.772
+    },
+    {
+     "text": "they didn't teach you.",
+     "t0": 47.772,
+     "t1": 48.699999999999996
+    }
+   ]
+  }
+ ],
+ "end": 51.32
+}

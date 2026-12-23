@@ -1,0 +1,70 @@
+{
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "end": 46.12,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "N1",
+   "text": "What if the Moon just... *disappeared*?",
+   "gap": 0.5,
+   "at": 0.3,
+   "dur": 3.34
+  },
+  {
+   "id": "N2",
+   "text": "First, the nights would get *really* dark. No moonlight. Ever.",
+   "gap": 0.5,
+   "at": 4.14,
+   "dur": 4.54
+  },
+  {
+   "id": "N3",
+   "text": "Then the oceans. The Moon causes most of our tides. Without it, tides would shrink to about a *third*.",
+   "gap": 0.5,
+   "at": 9.18,
+   "dur": 6.14
+  },
+  {
+   "id": "N4",
+   "text": "Animals that hunt, hide, or breed by moonlight would be completely *lost*.",
+   "gap": 0.5,
+   "at": 15.82,
+   "dur": 5.66
+  },
+  {
+   "id": "N5",
+   "text": "But the scariest part takes longer.",
+   "gap": 0.5,
+   "at": 21.98,
+   "dur": 2.46
+  },
+  {
+   "id": "N6",
+   "text": "The Moon keeps Earth's tilt steady. Without it, Earth would slowly start to *wobble*.",
+   "gap": 0.5,
+   "at": 24.94,
+   "dur": 5.82
+  },
+  {
+   "id": "N7",
+   "text": "Over millions of years, that could swing our seasons between *ice ages* and scorching heat.",
+   "gap": 0.5,
+   "at": 31.26,
+   "dur": 5.66
+  },
+  {
+   "id": "N8",
+   "text": "So next time you see the Moon, say *thanks*.",
+   "gap": 0.5,
+   "at": 37.42,
+   "dur": 2.78
+  },
+  {
+   "id": "N9",
+   "text": "What should I do next? Comment a what if.",
+   "gap": 0.5,
+   "at": 40.7,
+   "dur": 3.02
+  }
+ ]
+}

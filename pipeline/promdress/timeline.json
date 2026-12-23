@@ -1,0 +1,141 @@
+{
+ "lines": [
+  {
+   "id": "N1",
+   "at": 0.3,
+   "dur": 3.12,
+   "end": 3.42,
+   "chunks": [
+    {
+     "text": "She wrote this about",
+     "t0": 0.3,
+     "t1": 1.1199999999999999
+    },
+    {
+     "text": "the night that's supposed",
+     "t0": 1.1199999999999999,
+     "t1": 2.033
+    },
+    {
+     "text": "to be the best",
+     "t0": 2.033,
+     "t1": 2.807
+    },
+    {
+     "text": "of high school.",
+     "t0": 2.807,
+     "t1": 3.42
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "at": 4.1,
+   "dur": 0.96,
+   "end": 5.06,
+   "chunks": [
+    {
+     "text": "*Prom.*",
+     "t0": 4.1,
+     "t1": 5.06
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "at": 5.25,
+   "dur": 1.2,
+   "end": 6.45,
+   "chunks": [
+    {
+     "text": "Now imagine it's *you.*",
+     "t0": 5.25,
+     "t1": 6.45
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "at": 7.0,
+   "dur": 3.28,
+   "end": 10.28,
+   "chunks": [
+    {
+     "text": "Senior year is almost over,",
+     "t0": 7.0,
+     "t1": 8.8
+    },
+    {
+     "text": "and you feel like",
+     "t0": 8.8,
+     "t1": 9.46
+    },
+    {
+     "text": "you *missed* *it.*",
+     "t0": 9.46,
+     "t1": 10.28
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "at": 32.4,
+   "dur": 2.96,
+   "end": 35.36,
+   "chunks": [
+    {
+     "text": "You say you like",
+     "t0": 32.4,
+     "t1": 33.08
+    },
+    {
+     "text": "being alone.",
+     "t0": 33.08,
+     "t1": 33.936
+    },
+    {
+     "text": "That's what you tell *everyone.*",
+     "t0": 33.936,
+     "t1": 35.36
+    }
+   ]
+  },
+  {
+   "id": "N6",
+   "at": 40.2,
+   "dur": 2.88,
+   "end": 43.080000000000005,
+   "chunks": [
+    {
+     "text": "You handle everything yourself,",
+     "t0": 40.2,
+     "t1": 41.693000000000005
+    },
+    {
+     "text": "so nobody ever *notices.*",
+     "t0": 41.693000000000005,
+     "t1": 43.080000000000005
+    }
+   ]
+  },
+  {
+   "id": "N7",
+   "at": 54.0,
+   "dur": 1.28,
+   "end": 55.28,
+   "chunks": [
+    {
+     "text": "Which song should I",
+     "t0": 54.0,
+     "t1": 54.667
+    },
+    {
+     "text": "do *next?*",
+     "t0": 54.667,
+     "t1": 55.28
+    }
+   ]
+  }
+ ],
+ "end": 56.0
+}

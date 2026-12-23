@@ -1,0 +1,56 @@
+{
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "end": 78.0,
+ "lines": [
+  {
+   "id": "N1",
+   "at": 0.3,
+   "text": "Nobody really knows who *Jane* is."
+  },
+  {
+   "id": "N2",
+   "at": 2.7,
+   "text": "But this song tells you *exactly* what happened to her."
+  },
+  {
+   "id": "N3",
+   "at": 6.6,
+   "text": "Imagine you grew up with *her*."
+  },
+  {
+   "id": "N4",
+   "at": 9.0,
+   "text": "She was always going to be a *star*."
+  },
+  {
+   "id": "N5",
+   "at": 13.0,
+   "text": "Then the whole *world* learned her name."
+  },
+  {
+   "id": "N6",
+   "at": 26.0,
+   "text": "Everyone *loved* her... or said they did."
+  },
+  {
+   "id": "N7",
+   "at": 37.5,
+   "text": "But nobody ever asked if she was *okay*."
+  },
+  {
+   "id": "N8",
+   "at": 69.4,
+   "text": "They adored her... until they *didn't*."
+  },
+  {
+   "id": "N9",
+   "at": 72.4,
+   "text": "And you were the only one who never wanted *anything* from her."
+  },
+  {
+   "id": "N10",
+   "at": 75.3,
+   "text": "Which song should I do *next*?"
+  }
+ ]
+}

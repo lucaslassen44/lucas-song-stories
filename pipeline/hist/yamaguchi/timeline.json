@@ -1,0 +1,217 @@
+{
+ "lines": [
+  {
+   "id": "N1",
+   "at": 0.3,
+   "dur": 2.96,
+   "end": 3.26,
+   "chunks": [
+    {
+     "text": "This man survived *both*",
+     "t0": 0.3,
+     "t1": 2.129
+    },
+    {
+     "text": "atomic bombs.",
+     "t0": 2.129,
+     "t1": 3.26
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "at": 3.98,
+   "dur": 7.36,
+   "end": 11.34,
+   "chunks": [
+    {
+     "text": "His name was Tsutomu Yamaguchi.",
+     "t0": 3.98,
+     "t1": 6.913
+    },
+    {
+     "text": "In August 1945,",
+     "t0": 6.913,
+     "t1": 9.313
+    },
+    {
+     "text": "he was on a",
+     "t0": 9.313,
+     "t1": 9.804
+    },
+    {
+     "text": "work trip to *Hiroshima.*",
+     "t0": 9.804,
+     "t1": 11.34
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "at": 12.06,
+   "dur": 5.12,
+   "end": 17.18,
+   "chunks": [
+    {
+     "text": "On his last morning there,",
+     "t0": 12.06,
+     "t1": 13.4
+    },
+    {
+     "text": "the first atomic bomb exploded,",
+     "t0": 13.4,
+     "t1": 15.700000000000001
+    },
+    {
+     "text": "about *two* *miles* away.",
+     "t0": 15.700000000000001,
+     "t1": 17.18
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "at": 17.9,
+   "dur": 4.32,
+   "end": 22.22,
+   "chunks": [
+    {
+     "text": "Burned and hurt,",
+     "t0": 17.9,
+     "t1": 19.232999999999997
+    },
+    {
+     "text": "he took a train *home...*",
+     "t0": 19.232999999999997,
+     "t1": 21.287
+    },
+    {
+     "text": "to Nagasaki.",
+     "t0": 21.287,
+     "t1": 22.22
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "at": 22.94,
+   "dur": 2.88,
+   "end": 25.82,
+   "chunks": [
+    {
+     "text": "Three days later,",
+     "t0": 22.94,
+     "t1": 24.033
+    },
+    {
+     "text": "he was telling his",
+     "t0": 24.033,
+     "t1": 24.78
+    },
+    {
+     "text": "boss what happened...",
+     "t0": 24.78,
+     "t1": 25.82
+    }
+   ]
+  },
+  {
+   "id": "N6",
+   "at": 26.54,
+   "dur": 2.0,
+   "end": 28.54,
+   "chunks": [
+    {
+     "text": "when a second bomb",
+     "t0": 26.54,
+     "t1": 27.48
+    },
+    {
+     "text": "hit *Nagasaki.*",
+     "t0": 27.48,
+     "t1": 28.54
+    }
+   ]
+  },
+  {
+   "id": "N7",
+   "at": 29.26,
+   "dur": 3.76,
+   "end": 33.02,
+   "chunks": [
+    {
+     "text": "Again,",
+     "t0": 29.26,
+     "t1": 29.62
+    },
+    {
+     "text": "about two miles away.",
+     "t0": 29.62,
+     "t1": 31.020000000000003
+    },
+    {
+     "text": "And again,",
+     "t0": 31.020000000000003,
+     "t1": 32.087
+    },
+    {
+     "text": "he *survived.*",
+     "t0": 32.087,
+     "t1": 33.02
+    }
+   ]
+  },
+  {
+   "id": "N8",
+   "at": 33.74,
+   "dur": 4.4,
+   "end": 38.14,
+   "chunks": [
+    {
+     "text": "He lived to be",
+     "t0": 33.74,
+     "t1": 34.346000000000004
+    },
+    {
+     "text": "ninety three,",
+     "t0": 34.346000000000004,
+     "t1": 35.2
+    },
+    {
+     "text": "and spent his later",
+     "t0": 35.2,
+     "t1": 36.033
+    },
+    {
+     "text": "years speaking out *against*",
+     "t0": 36.033,
+     "t1": 37.230000000000004
+    },
+    {
+     "text": "nuclear weapons.",
+     "t0": 37.230000000000004,
+     "t1": 38.14
+    }
+   ]
+  },
+  {
+   "id": "N9",
+   "at": 38.86,
+   "dur": 2.32,
+   "end": 41.18,
+   "chunks": [
+    {
+     "text": "Follow for more incredible",
+     "t0": 38.86,
+     "t1": 40.284
+    },
+    {
+     "text": "true stories.",
+     "t0": 40.284,
+     "t1": 41.18
+    }
+   ]
+  }
+ ],
+ "end": 43.8
+}

@@ -1,0 +1,63 @@
+{
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "end": 47.88,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "N1",
+   "text": "In 1919, a wave of *molasses* flooded a city.",
+   "gap": 0.5,
+   "at": 0.3,
+   "dur": 4.14
+  },
+  {
+   "id": "N2",
+   "text": "Boston. A giant tank holds over *two million gallons* of sticky syrup.",
+   "gap": 0.5,
+   "at": 4.94,
+   "dur": 5.66
+  },
+  {
+   "id": "N3",
+   "text": "Locals say it leaks. So the company paints it *brown*, so no one can see.",
+   "gap": 0.5,
+   "at": 11.1,
+   "dur": 5.18
+  },
+  {
+   "id": "N4",
+   "text": "January fifteenth. A warm day. Then, a sound like *machine guns*. The rivets are popping.",
+   "gap": 0.5,
+   "at": 16.78,
+   "dur": 7.18
+  },
+  {
+   "id": "N5",
+   "text": "The tank bursts. A wave of molasses up to *twenty five feet* tall rushes through the streets.",
+   "gap": 0.5,
+   "at": 24.46,
+   "dur": 7.5
+  },
+  {
+   "id": "N6",
+   "text": "Twenty one people lost their lives. Rescuers waded through it for *days*.",
+   "gap": 0.5,
+   "at": 32.46,
+   "dur": 4.62
+  },
+  {
+   "id": "N7",
+   "text": "And for decades, people said on hot days... you could still *smell* it.",
+   "gap": 0.5,
+   "at": 37.58,
+   "dur": 4.94
+  },
+  {
+   "id": "N8",
+   "text": "Follow for more history they didn't teach you.",
+   "gap": 0.5,
+   "at": 43.02,
+   "dur": 2.46
+  }
+ ]
+}

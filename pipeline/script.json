@@ -1,0 +1,253 @@
+{
+ "title": "Mr. Brightside",
+ "voice": "am_puck",
+ "lines": [
+  {
+   "id": "H1",
+   "at": 0.35,
+   "speed": 1.02,
+   "semi": 0.2,
+   "gain": 1,
+   "tts": "He wrote this song... after catching his girlfriend cheating.",
+   "cap": [
+    "He wrote this *song*...",
+    "after catching his",
+    "girlfriend *cheating.*"
+   ]
+  },
+  {
+   "id": "H2",
+   "at": 6.1,
+   "speed": 0.98,
+   "semi": 0.4,
+   "gain": 1,
+   "tts": "Now imagine it's you.",
+   "cap": [
+    "Now imagine",
+    "it's *you.*"
+   ]
+  },
+  {
+   "id": "A1",
+   "at": 8.05,
+   "speed": 1.05,
+   "semi": 0.3,
+   "gain": 0,
+   "tts": "Saturday night. The party's loud.",
+   "cap": [
+    "*Saturday* night.",
+    "The party's *loud.*"
+   ]
+  },
+  {
+   "id": "A2",
+   "at": 10.55,
+   "speed": 1.0,
+   "semi": 0.0,
+   "gain": 0,
+   "tts": "And you only came for one person.",
+   "cap": [
+    "And you only came",
+    "for *one* person."
+   ]
+  },
+  {
+   "id": "A3",
+   "at": 12.85,
+   "speed": 1.0,
+   "semi": 0.4,
+   "gain": 0,
+   "tts": "She walks in. She sees you... and smiles.",
+   "cap": [
+    "She *walks in.*",
+    "She sees you...",
+    "and *smiles.*"
+   ]
+  },
+  {
+   "id": "A4",
+   "at": 16.0,
+   "speed": 0.94,
+   "semi": 0.2,
+   "gain": 0,
+   "tts": "For a second... everything's fine.",
+   "cap": [
+    "For a second...",
+    "everything's *fine.*"
+   ]
+  },
+  {
+   "id": "T1",
+   "at": 18.65,
+   "speed": 1.0,
+   "semi": 0.6,
+   "gain": 2,
+   "tts": "This is Mr. Brightside, by The Killers.",
+   "cap": [
+    "This is",
+    "\"*Mr. Brightside*\"",
+    "by *The Killers.*"
+   ]
+  },
+  {
+   "id": "T2",
+   "at": 21.75,
+   "speed": 1.02,
+   "semi": 0.2,
+   "gain": 0,
+   "tts": "Their very first single.",
+   "cap": [
+    "Their very *first* single."
+   ]
+  },
+  {
+   "id": "B1",
+   "at": 24.45,
+   "speed": 0.95,
+   "semi": -0.4,
+   "gain": 0,
+   "tts": "Then he shows up.",
+   "cap": [
+    "Then *he* shows up."
+   ]
+  },
+  {
+   "id": "B2",
+   "at": 26.05,
+   "speed": 1.04,
+   "semi": 0.0,
+   "gain": -1,
+   "tts": "You tell yourself it's nothing. Just a friend. Just a conversation.",
+   "cap": [
+    "You tell yourself",
+    "it's *nothing.*",
+    "Just a *friend.*",
+    "Just a *conversation.*"
+   ]
+  },
+  {
+   "id": "B3",
+   "at": 30.55,
+   "speed": 1.0,
+   "semi": 0.2,
+   "gain": 0,
+   "tts": "She laughs at something he says.",
+   "cap": [
+    "She *laughs*",
+    "at something he says."
+   ]
+  },
+  {
+   "id": "B4",
+   "at": 32.6,
+   "speed": 0.96,
+   "semi": -0.3,
+   "gain": 0,
+   "tts": "You hold your drink a little tighter.",
+   "cap": [
+    "You hold your drink",
+    "a little *tighter.*"
+   ]
+  },
+  {
+   "id": "B5",
+   "at": 35.3,
+   "speed": 0.92,
+   "semi": -0.6,
+   "gain": -1,
+   "tts": "Then they leave... together.",
+   "cap": [
+    "Then they *leave*...",
+    "*together.*"
+   ]
+  },
+  {
+   "id": "B6",
+   "at": 38.1,
+   "speed": 1.0,
+   "semi": -0.2,
+   "gain": 0,
+   "tts": "And your mind fills in everything you can't see.",
+   "cap": [
+    "And your *mind* fills in",
+    "everything",
+    "you *can't see.*"
+   ]
+  },
+  {
+   "id": "B7",
+   "at": 41.55,
+   "speed": 1.0,
+   "semi": 0.0,
+   "gain": 0,
+   "tts": "You start typing... who was that?",
+   "cap": [
+    "You start *typing*...",
+    "\"who was *that?*\""
+   ]
+  },
+  {
+   "id": "B8",
+   "at": 44.9,
+   "speed": 0.9,
+   "semi": -0.6,
+   "gain": -2,
+   "tts": "Delete. You don't send it.",
+   "cap": [
+    "*Delete.*",
+    "You don't *send* it."
+   ]
+  },
+  {
+   "id": "C1",
+   "at": 47.3,
+   "speed": 0.95,
+   "semi": -0.4,
+   "gain": -1,
+   "tts": "At two a.m., you're walking home alone...",
+   "cap": [
+    "At *2 a.m.*,",
+    "you're walking home",
+    "*alone*..."
+   ]
+  },
+  {
+   "id": "C2",
+   "at": 50.85,
+   "speed": 0.9,
+   "semi": -0.8,
+   "gain": -2,
+   "tts": "telling yourself you're fine.",
+   "cap": [
+    "telling yourself",
+    "you're *fine.*"
+   ]
+  },
+  {
+   "id": "D1",
+   "at": 55.0,
+   "speed": 1.04,
+   "semi": 0.8,
+   "gain": 2,
+   "tts": "Twenty years later, the whole world still screams this song...",
+   "cap": [
+    "*20 years* later,",
+    "the whole world",
+    "still *screams* this song..."
+   ]
+  },
+  {
+   "id": "D2",
+   "at": 59.3,
+   "speed": 0.96,
+   "semi": 0.4,
+   "gain": 2,
+   "tts": "because everyone's been Mr. Brightside.",
+   "cap": [
+    "because *everyone's*",
+    "been *Mr. Brightside.*"
+   ]
+  }
+ ],
+ "end": 66.5
+}

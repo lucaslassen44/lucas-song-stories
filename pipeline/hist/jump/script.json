@@ -1,0 +1,63 @@
+{
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "end": 38.92,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "N1",
+   "text": "What if all eight billion people *jumped* at the same time?",
+   "gap": 0.5,
+   "at": 0.3,
+   "dur": 4.06
+  },
+  {
+   "id": "N2",
+   "text": "First, we'd all need to be in one place. Everyone, packed shoulder to shoulder.",
+   "gap": 0.5,
+   "at": 4.86,
+   "dur": 4.54
+  },
+  {
+   "id": "N3",
+   "text": "We'd all fit in an area about the size of *Rhode Island*.",
+   "gap": 0.5,
+   "at": 9.9,
+   "dur": 3.02
+  },
+  {
+   "id": "N4",
+   "text": "Three. Two. One. *Jump*!",
+   "gap": 0.5,
+   "at": 13.42,
+   "dur": 3.98
+  },
+  {
+   "id": "N5",
+   "text": "And... the Earth moves less than the width of an *atom*.",
+   "gap": 0.5,
+   "at": 17.9,
+   "dur": 4.54
+  },
+  {
+   "id": "N6",
+   "text": "Turns out, the Earth is just *way* too heavy.",
+   "gap": 0.5,
+   "at": 22.94,
+   "dur": 3.74
+  },
+  {
+   "id": "N7",
+   "text": "The real problem is getting home. Eight billion people, one tiny state, and *no plan*.",
+   "gap": 0.5,
+   "at": 27.18,
+   "dur": 6.78
+  },
+  {
+   "id": "N8",
+   "text": "Follow for more what ifs.",
+   "gap": 0.5,
+   "at": 34.46,
+   "dur": 2.06
+  }
+ ]
+}

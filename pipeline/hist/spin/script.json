@@ -1,0 +1,63 @@
+{
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "end": 42.52,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "N1",
+   "text": "What if the Earth suddenly *stopped spinning*?",
+   "gap": 0.5,
+   "at": 0.3,
+   "dur": 2.94
+  },
+  {
+   "id": "N2",
+   "text": "Right now, at the equator, you're moving about *one thousand miles an hour*. You just can't feel it.",
+   "gap": 0.5,
+   "at": 3.74,
+   "dur": 6.06
+  },
+  {
+   "id": "N3",
+   "text": "If the Earth stopped, you wouldn't. You, the air, the oceans... *everything* keeps going.",
+   "gap": 0.5,
+   "at": 10.3,
+   "dur": 6.7
+  },
+  {
+   "id": "N4",
+   "text": "Winds faster than any *tornado* would sweep the planet.",
+   "gap": 0.5,
+   "at": 17.5,
+   "dur": 3.26
+  },
+  {
+   "id": "N5",
+   "text": "Over time, the oceans would drain toward the *poles*, and a giant band of land would rise around the middle.",
+   "gap": 0.5,
+   "at": 21.26,
+   "dur": 6.14
+  },
+  {
+   "id": "N6",
+   "text": "And a single day? It would last a *whole year*. Six months of sunlight. Six months of night.",
+   "gap": 0.5,
+   "at": 27.9,
+   "dur": 7.02
+  },
+  {
+   "id": "N7",
+   "text": "Good news: it's basically *impossible*.",
+   "gap": 0.5,
+   "at": 35.42,
+   "dur": 2.38
+  },
+  {
+   "id": "N8",
+   "text": "Follow for more what ifs.",
+   "gap": 0.5,
+   "at": 38.3,
+   "dur": 1.82
+  }
+ ]
+}

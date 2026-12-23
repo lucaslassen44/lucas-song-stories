@@ -1,0 +1,70 @@
+{
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "end": 40.84,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "N1",
+   "text": "In 1518, a whole city started dancing... and couldn't *stop*.",
+   "gap": 0.5,
+   "at": 0.3,
+   "dur": 5.34
+  },
+  {
+   "id": "N2",
+   "text": "It began with one woman in Strasbourg. She stepped into the street and *danced*. For days.",
+   "gap": 0.5,
+   "at": 6.14,
+   "dur": 7.26
+  },
+  {
+   "id": "N3",
+   "text": "Within a week, dozens had joined her.",
+   "gap": 0.5,
+   "at": 13.9,
+   "dur": 2.14
+  },
+  {
+   "id": "N4",
+   "text": "Within a month, there were around *four hundred*.",
+   "gap": 0.5,
+   "at": 16.54,
+   "dur": 2.62
+  },
+  {
+   "id": "N5",
+   "text": "The city leaders had a plan. *More* dancing. They hired musicians and built a stage.",
+   "gap": 0.5,
+   "at": 19.66,
+   "dur": 6.22
+  },
+  {
+   "id": "N6",
+   "text": "It made everything *worse*.",
+   "gap": 0.5,
+   "at": 26.38,
+   "dur": 1.5
+  },
+  {
+   "id": "N7",
+   "text": "Some reports say dancers collapsed from *exhaustion*.",
+   "gap": 0.5,
+   "at": 28.38,
+   "dur": 3.34
+  },
+  {
+   "id": "N8",
+   "text": "To this day, no one knows *exactly* why it happened.",
+   "gap": 0.5,
+   "at": 32.22,
+   "dur": 3.18
+  },
+  {
+   "id": "N9",
+   "text": "Follow for more history that sounds fake.",
+   "gap": 0.5,
+   "at": 35.9,
+   "dur": 2.54
+  }
+ ]
+}

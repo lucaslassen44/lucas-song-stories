@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Montserrat";font-weight:800;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Montserrat";font-weight:900;src:url(node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2) format("woff2")}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import { S } from './engine/core.js';
+const mode = new URLSearchParams(location.search).get('mode') || 'video';
+const SCENES = { test: ['./engine/test.js', 'build/timeline.json'], video: ['./scenes/brightside.js', 'build/timeline.json'], v2: ['./scenes/brightside2.js', 'v2/timeline.json'], bdc: ['./scenes/bdc.js', 'bdc/timeline.json'], jane: ['./scenes/jane.js', 'jane/timeline.json'], promdress: ['./scenes/promdress.js', 'promdress/timeline.json'], promqueen: ['./scenes/promqueen.js', 'promqueen/timeline.json'], mb3: ['./scenes/v3_brightside.js', 'v3/brightside/timeline.json'], bdc3: ['./scenes/v3_bdc.js', 'v3/bdc/timeline.json'], jane3: ['./scenes/v3_jane.js', 'v3/jane/timeline.json'], pd3: ['./scenes/v3_promdress.js', 'v3/promdress/timeline.json'], pq3: ['./scenes/v3_promqueen.js', 'v3/promqueen/timeline.json'], h_emu: ['./scenes/h_emu.js', 'hist/emu/timeline.json'], h_moon: ['./scenes/h_moon.js', 'hist/moon/timeline.json'], h_dance: ['./scenes/h_dance.js', 'hist/dance/timeline.json'], h_blackhole: ['./scenes/h_blackhole.js', 'hist/blackhole/timeline.json'], h_molasses: ['./scenes/h_molasses.js', 'hist/molasses/timeline.json'], h_spin: ['./scenes/h_spin.js', 'hist/spin/timeline.json'], h_rabbits: ['./scenes/h_rabbits.js', 'hist/rabbits/timeline.json'], h_yamaguchi: ['./scenes/h_yamaguchi.js', 'hist/yamaguchi/timeline.json'], h_jump: ['./scenes/h_jump.js', 'hist/jump/timeline.json'], h_sleep: ['./scenes/h_sleep.js', 'hist/sleep/timeline.json'] };
+const [modPath, tlPath] = SCENES[mode] || SCENES.video;
+const mod = await import(modPath);
+S.timeline = await (await fetch(tlPath)).json();
+await document.fonts.load('900 60px Montserrat'); await document.fonts.load('800 60px Montserrat');
+const c = document.getElementById('c'), g = c.getContext('2d');
+window.frame = (t, fmt = 'image/jpeg') => { S.qa = []; g.setTransform(1,0,0,1,0,0); g.clearRect(0,0,1080,1920); mod.draw(g, t); return { img: c.toDataURL(fmt, 0.95), qa: S.qa }; };
+window.ready = true;
+</script></body></html>

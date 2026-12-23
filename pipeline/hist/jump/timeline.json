@@ -1,0 +1,189 @@
+{
+ "lines": [
+  {
+   "id": "N1",
+   "at": 0.3,
+   "dur": 3.84,
+   "end": 4.14,
+   "chunks": [
+    {
+     "text": "What if all eight",
+     "t0": 0.3,
+     "t1": 1.33
+    },
+    {
+     "text": "billion people *jumped* at",
+     "t0": 1.33,
+     "t1": 3.1199999999999997
+    },
+    {
+     "text": "the same time?",
+     "t0": 3.1199999999999997,
+     "t1": 4.14
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "at": 4.86,
+   "dur": 4.32,
+   "end": 9.18,
+   "chunks": [
+    {
+     "text": "First,",
+     "t0": 4.86,
+     "t1": 5.367
+    },
+    {
+     "text": "we'd all need to",
+     "t0": 5.367,
+     "t1": 5.873
+    },
+    {
+     "text": "be in one place. Everyone,",
+     "t0": 5.873,
+     "t1": 7.946
+    },
+    {
+     "text": "packed shoulder to shoulder.",
+     "t0": 7.946,
+     "t1": 9.18
+    }
+   ]
+  },
+  {
+   "id": "N3",
+   "at": 9.9,
+   "dur": 2.8,
+   "end": 12.7,
+   "chunks": [
+    {
+     "text": "We'd all fit in",
+     "t0": 9.9,
+     "t1": 10.567
+    },
+    {
+     "text": "an area about the",
+     "t0": 10.567,
+     "t1": 11.484
+    },
+    {
+     "text": "size of *Rhode* *Island.*",
+     "t0": 11.484,
+     "t1": 12.7
+    }
+   ]
+  },
+  {
+   "id": "N4",
+   "at": 13.42,
+   "dur": 3.76,
+   "end": 17.18,
+   "chunks": [
+    {
+     "text": "Three. Two. One. *Jump!*",
+     "t0": 13.42,
+     "t1": 17.18
+    }
+   ]
+  },
+  {
+   "id": "N5",
+   "at": 17.9,
+   "dur": 4.32,
+   "end": 22.22,
+   "chunks": [
+    {
+     "text": "And...",
+     "t0": 17.9,
+     "t1": 19.459999999999997
+    },
+    {
+     "text": "the Earth moves less",
+     "t0": 19.459999999999997,
+     "t1": 20.747999999999998
+    },
+    {
+     "text": "than the width of",
+     "t0": 20.747999999999998,
+     "t1": 21.633
+    },
+    {
+     "text": "an *atom.*",
+     "t0": 21.633,
+     "t1": 22.22
+    }
+   ]
+  },
+  {
+   "id": "N6",
+   "at": 22.94,
+   "dur": 3.52,
+   "end": 26.46,
+   "chunks": [
+    {
+     "text": "Turns out,",
+     "t0": 22.94,
+     "t1": 23.64
+    },
+    {
+     "text": "the Earth is just",
+     "t0": 23.64,
+     "t1": 24.92
+    },
+    {
+     "text": "*way* too heavy.",
+     "t0": 24.92,
+     "t1": 26.46
+    }
+   ]
+  },
+  {
+   "id": "N7",
+   "at": 27.18,
+   "dur": 6.56,
+   "end": 33.74,
+   "chunks": [
+    {
+     "text": "The real problem is",
+     "t0": 27.18,
+     "t1": 28.49
+    },
+    {
+     "text": "getting home.",
+     "t0": 28.49,
+     "t1": 29.247
+    },
+    {
+     "text": "Eight billion people,",
+     "t0": 29.247,
+     "t1": 31.24
+    },
+    {
+     "text": "one tiny state,",
+     "t0": 31.24,
+     "t1": 32.48
+    },
+    {
+     "text": "and *no* *plan.*",
+     "t0": 32.48,
+     "t1": 33.74
+    }
+   ]
+  },
+  {
+   "id": "N8",
+   "at": 34.46,
+   "dur": 1.84,
+   "end": 36.300000000000004,
+   "chunks": [
+    {
+     "text": "Follow for more what ifs.",
+     "t0": 34.46,
+     "t1": 36.300000000000004
+    }
+   ]
+  }
+ ],
+ "end": 38.92
+}

@@ -1,0 +1,70 @@
+{
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "end": 43.8,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "N1",
+   "text": "This man survived *both* atomic bombs.",
+   "gap": 0.5,
+   "at": 0.3,
+   "dur": 3.18
+  },
+  {
+   "id": "N2",
+   "text": "His name was Tsutomu Yamaguchi. In August 1945, he was on a work trip to *Hiroshima*.",
+   "gap": 0.5,
+   "at": 3.98,
+   "dur": 7.58
+  },
+  {
+   "id": "N3",
+   "text": "On his last morning there, the first atomic bomb exploded, about *two miles* away.",
+   "gap": 0.5,
+   "at": 12.06,
+   "dur": 5.34
+  },
+  {
+   "id": "N4",
+   "text": "Burned and hurt, he took a train *home*... to Nagasaki.",
+   "gap": 0.5,
+   "at": 17.9,
+   "dur": 4.54
+  },
+  {
+   "id": "N5",
+   "text": "Three days later, he was telling his boss what happened...",
+   "gap": 0.5,
+   "at": 22.94,
+   "dur": 3.1
+  },
+  {
+   "id": "N6",
+   "text": "when a second bomb hit *Nagasaki*.",
+   "gap": 0.5,
+   "at": 26.54,
+   "dur": 2.22
+  },
+  {
+   "id": "N7",
+   "text": "Again, about two miles away. And again, he *survived*.",
+   "gap": 0.5,
+   "at": 29.26,
+   "dur": 3.98
+  },
+  {
+   "id": "N8",
+   "text": "He lived to be ninety three, and spent his later years speaking out *against* nuclear weapons.",
+   "gap": 0.5,
+   "at": 33.74,
+   "dur": 4.62
+  },
+  {
+   "id": "N9",
+   "text": "Follow for more incredible true stories.",
+   "gap": 0.5,
+   "at": 38.86,
+   "dur": 2.54
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "end": 44.84,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "N1",
+   "text": "Napoleon conquered half of Europe... and got defeated by *rabbits*.",
+   "gap": 0.5,
+   "at": 0.3,
+   "dur": 5.02
+  },
+  {
+   "id": "N2",
+   "text": "In 1807, after a huge victory, he wanted to celebrate with a *rabbit hunt*.",
+   "gap": 0.5,
+   "at": 5.82,
+   "dur": 5.34
+  },
+  {
+   "id": "N3",
+   "text": "His chief of staff rounded up *hundreds* of rabbits.",
+   "gap": 0.5,
+   "at": 11.66,
+   "dur": 3.18
+  },
+  {
+   "id": "N4",
+   "text": "There was just one problem. They were *farm* rabbits. They weren't scared of people.",
+   "gap": 0.5,
+   "at": 15.34,
+   "dur": 5.18
+  },
+  {
+   "id": "N5",
+   "text": "They thought Napoleon was bringing them *food*.",
+   "gap": 0.5,
+   "at": 21.02,
+   "dur": 2.06
+  },
+  {
+   "id": "N6",
+   "text": "When the cages opened, the rabbits didn't run away. They *charged*.",
+   "gap": 0.5,
+   "at": 23.58,
+   "dur": 3.98
+  },
+  {
+   "id": "N7",
+   "text": "Napoleon tried to fight them off. They kept coming, climbing up his legs.",
+   "gap": 0.5,
+   "at": 28.06,
+   "dur": 5.26
+  },
+  {
+   "id": "N8",
+   "text": "The Emperor of France *retreated* to his carriage.",
+   "gap": 0.5,
+   "at": 33.82,
+   "dur": 2.54
+  },
+  {
+   "id": "N9",
+   "text": "At least, that's how the story goes. Follow for more history that sounds fake.",
+   "gap": 0.5,
+   "at": 36.86,
+   "dur": 5.58
+  }
+ ]
+}
