@@ -1,5 +1,5 @@
 DONE bruno/ep01/ep01.mp4
-history/mike/mike.mp4
+DONE history/mike/mike.mp4
 history/sam/sam.mp4
 bruno/ep02/ep02.mp4
 bruno/ep03/ep03.mp4
