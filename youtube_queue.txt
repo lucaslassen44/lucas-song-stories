@@ -3,6 +3,7 @@ DONE history/mike/mike.mp4
 DONE history/sam/sam.mp4
 bruno/ep05/ep05.mp4
 bruno/ep04/ep04.mp4
+bruno/ep06/ep06.mp4
 bruno/ep02/ep02.mp4
 bruno/ep03/ep03.mp4
 history/emu/emu.mp4
