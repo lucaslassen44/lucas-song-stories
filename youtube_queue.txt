@@ -6,6 +6,9 @@ DONE bruno/ep05/ep05.mp4
 DONE bruno/ep07/ep07.mp4
 DONE bruno/ep08/ep08.mp4
 bruno/ep09/ep09.mp4
+bruno/ep11/ep11.mp4
+bruno/ep10/ep10.mp4
+bruno/ep12/ep12.mp4
 bruno/ep04/ep04.mp4
 bruno/ep06/ep06.mp4
 bruno/ep02/ep02.mp4
