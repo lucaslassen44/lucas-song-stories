@@ -5,7 +5,7 @@ DONE history/onoda/onoda.mp4
 DONE bruno/ep05/ep05.mp4
 DONE bruno/ep07/ep07.mp4
 DONE bruno/ep08/ep08.mp4
-bruno/ep09/ep09.mp4
+DONE bruno/ep09/ep09.mp4  https://www.youtube.com/watch?v=vGtyWJuYyzk
 DONE bruno/ep11/ep11.mp4  https://www.youtube.com/watch?v=B2j5DkvQvXE
 bruno/ep10/ep10.mp4
 bruno/ep12/ep12.mp4
