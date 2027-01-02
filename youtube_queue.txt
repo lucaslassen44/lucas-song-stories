@@ -9,6 +9,9 @@ DONE bruno/ep09/ep09.mp4  https://www.youtube.com/watch?v=vGtyWJuYyzk
 DONE bruno/ep11/ep11.mp4  https://www.youtube.com/watch?v=B2j5DkvQvXE
 bruno/ep10/ep10.mp4
 bruno/ep12/ep12.mp4
+bruno/ep13/ep13.mp4
+bruno/ep14/ep14.mp4
+bruno/ep15/ep15.mp4
 bruno/ep04/ep04.mp4
 bruno/ep06/ep06.mp4
 bruno/ep02/ep02.mp4
